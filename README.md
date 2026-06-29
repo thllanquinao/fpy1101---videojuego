@@ -1,1 +1,3 @@
-# fpy1101---videojuego
+Mundo del Boxeo Python
+
+Este simulador de carrera en texto te pone al mando de un boxeador novato que busca alcanzar la cima mundial antes de cumplir 35 años o perder su durabilidad física. Jugarás a través de un menú interactivo donde debes equilibrar estratégicamente peleas por turnos (gestionando sabiamente tu vida y estamina) con años sabáticos de entrenamiento para recuperarte del desgaste. Al alcanzar 100 puntos de experiencia desbloquearás la recompensa "Ojo de Tigre" (+15 de poder permanente), y si logras retirarte con al menos 3 victorias, conseguirás el codiciado título final de "Leyenda Invicta".
